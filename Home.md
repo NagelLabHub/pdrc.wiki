@@ -58,7 +58,7 @@ CometChip data can be analyzed by fitting DNA repair kinetics models that descri
 
 <table>
 <tr>
-<td width="55%" valign="top">
+<td width="65%" valign="top">
 
 The adaptive method evaluates four Bayesian models:
 
@@ -82,7 +82,7 @@ The model with the lowest score is selected.
 
 
 </td>
-<td width="45%" valign="top">
+<td width="35%" valign="top">
 
 <img src="https://github.com/user-attachments/assets/958e5f4c-a8bb-4030-8a63-d849374c43b8" width="280"/>
 
